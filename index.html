@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mary Apps</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f8f9fa;
+      color: #333;
+      min-height: 100vh;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      color: white;
+      text-align: center;
+      padding: 60px 20px 50px;
+    }
+
+    .header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      font-size: 1.05rem;
+      opacity: 0.85;
+    }
+
+    .apps {
+      max-width: 720px;
+      margin: -30px auto 40px;
+      padding: 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .app-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .app-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    .app-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      flex-shrink: 0;
+    }
+
+    .app-info { flex: 1; }
+
+    .app-info h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .app-info .tagline {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    .badge-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 20px;
+      background: #f1f3f5;
+      color: #555;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .badge:hover { background: #e2e5e9; }
+
+    .badge svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.85rem;
+      color: #999;
+    }
+
+    .footer a {
+      color: #6366f1;
+      text-decoration: none;
+    }
+
+    /* App icon colors */
+    .icon-pinca { background: linear-gradient(135deg, #3b82f6, #2563eb); color: white; }
+    .icon-diary { background: linear-gradient(135deg, #f59e0b, #f97316); color: white; }
+    .icon-parcel { background: linear-gradient(135deg, #10b981, #059669); color: white; }
+
+    @media (max-width: 480px) {
+      .header { padding: 40px 20px 40px; }
+      .header h1 { font-size: 1.6rem; }
+      .app-card { padding: 18px; gap: 14px; }
+      .app-icon { width: 56px; height: 56px; font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Mary Apps</h1>
+    <p>일상을 더 편리하게 만드는 앱</p>
+  </div>
+
+  <div class="apps">
+
+    <!-- PinCa -->
+    <div class="app-card">
+      <div class="app-icon icon-pinca">📍</div>
+      <div class="app-info">
+        <h2>PinCa - 주차 위치 저장</h2>
+        <p class="tagline">주차한 곳을 잊지 마세요. 한 탭으로 위치를 저장하고 지도에서 바로 찾아갈 수 있어요.</p>
+        <div class="badge-row">
+          <a class="badge" href="https://apps.apple.com/kr/app/pinca-%EC%A3%BC%EC%B0%A8-%EC%9C%84%EC%B9%98-%EC%A0%80%EC%9E%A5/id6758684973" target="_blank">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            App Store
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 안부일기 -->
+    <div class="app-card">
+      <div class="app-icon icon-diary">💛</div>
+      <div class="app-info">
+        <h2>안부일기</h2>
+        <p class="tagline">하루의 감정을 기록하고 돌아보세요. 나만의 감정 다이어리로 마음을 챙기는 습관을 만들어요.</p>
+        <div class="badge-row">
+          <a class="badge" href="https://apps.apple.com/kr/app/%EC%95%88%EB%B6%80%EC%9D%BC%EA%B8%B0/id6758825412" target="_blank">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            App Store
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <p>© 2025 Mary Apps. All rights reserved.</p>
+    <p style="margin-top: 6px;"><a href="mailto:your-email@example.com">문의하기</a></p>
+  </div>
+
+</body>
+</html>
